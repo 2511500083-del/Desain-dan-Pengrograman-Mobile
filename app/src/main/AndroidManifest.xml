@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AplikasiSaya">
         <activity
+            android:name=".PertemuanDuaBelas"
+            android:exported="false" />
+        <activity
+            android:name=".FormBiodata"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
